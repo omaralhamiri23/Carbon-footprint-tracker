@@ -26,3 +26,13 @@ Along the way, I also kept learning on my own through courses and workshops, lik
 - Collected information and data related to carbon emissions, and analyzed it using pandas in Python.
 - Prepared and reviewed surveys for businesses about their electricity use, how they measure their carbon emissions, and the difficulties they face when preparing emissions reports.
 - Presented RECtify at the Make it in the Emirates exhibition.
+
+## What I learned
+The business surveys taught me the most. Companies told us they weren't sure what they had to report and that their energy data was spread across different places. Those answers became the problems RECtify tries to solve.
+
+While working on RECtify, I noticed that most carbon tools were built for companies, not for individuals. That became my independent research.
+
+RECtify helps businesses track their emissions today. My research explored how AI could take the next step and help individuals too, and that's what I want to study.
+
+## Where's the code
+The RECtify code is in a private repository owned by the RECtify team, so I can't share it publicly. Access can be shared on request.
