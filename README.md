@@ -1,0 +1,20 @@
+# RECtify – My Role
+RECtify was my first real project.
+It is a carbon reporting platform that helps small and medium-sized businesses measure their carbon emissions.
+I joined it in the summer of 2025, after Grade 9, working under the supervision of Dr. Khaled Alsamri at UAE University.
+
+## What RECtify does
+A business enters its data step by step, and the platform sorts it into Scope 1, 2 and 3 emissions and creates a report it can export and share. It also has an AI-powered chatbot.
+
+## How I learned
+When I started, I was a complete beginner. For about three weeks, Dr. Alsamri met with me three days a week for 60 to 90 minutes. He taught me Python basics, problem solving, data collection, and how to use GitHub. In my free time I watched YouTube videos and read websites he suggested on Python, pandas, and Matplotlib. After that, he gave me tasks to work on myself, and I went back to him whenever I got stuck or needed to check something.
+
+Along the way, I also kept learning on my own through courses and workshops, like:
+
+- Data Science and Machine Learning 1 (Columbia University Pre-College Programs, Summer 2026)
+- Introduction to Python (SoloLearn, 2026)
+- Introduction to Generative AI and Agents (Microsoft, 2026)
+- AI Agents for Beginners (Simplilearn, 2026)
+- Understanding Agentic AI (Agent Academy, 2026)
+- One Million Prompters (Dubai Centre for AI, 2026)
+- Diploma in AI and the Future (Ministry of Interior, 2025)
