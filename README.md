@@ -18,3 +18,11 @@ Along the way, I also kept learning on my own through courses and workshops, lik
 - Understanding Agentic AI (Agent Academy, 2026)
 - One Million Prompters (Dubai Centre for AI, 2026)
 - Diploma in AI and the Future (Ministry of Interior, 2025)
+
+## What I worked on
+- Co-founded RECtify with Dr. Khaled Alsamri and Rashed Al Neyadi.
+- Read and reviewed the platform's code (JavaScript and TypeScript) with Dr. Alsamri, researched the parts I didn't understand, and analyzed how each part worked. I didn't write the platform's code, but this is how I learned to read real code.
+- Rewrote parts of the code in my own learning file, to practice and keep for later.
+- Collected information and data related to carbon emissions, and analyzed it using pandas in Python.
+- Prepared and reviewed surveys for businesses about their electricity use, how they measure their carbon emissions, and the difficulties they face when preparing emissions reports.
+- Presented RECtify at the Make it in the Emirates exhibition.
