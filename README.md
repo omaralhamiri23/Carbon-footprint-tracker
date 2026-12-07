@@ -4,7 +4,7 @@ It is a carbon reporting platform that helps small and medium-sized businesses m
 I joined it in the summer of 2025, after Grade 9, working under the supervision of Dr. Khaled Alsamri at UAE University.
 
 ## What RECtify does
-A business enters its data step by step, and the platform sorts it into Scope 1, 2 and 3 emissions and creates a report it can export and share. It also has an AI-powered chatbot.
+A business enters its data step by step, and the platform sorts it into Scope 1, 2 and 3 emissions and creates a report it can export and share. It also has an AI-powered chatbot. You can see the platform here: [rectifygo.com](https://rectifygo.com)
 
 ## How I learned
 When I started, I was a complete beginner. For about three weeks, Dr. Alsamri met with me three days a week for 60 to 90 minutes. He taught me Python basics, problem solving, data collection, and how to use GitHub. In my free time I watched YouTube videos and read websites he suggested on Python, pandas, and Matplotlib. After that, he gave me tasks to work on myself, and I went back to him whenever I got stuck or needed to check something.
@@ -30,7 +30,7 @@ Along the way, I also kept learning on my own through courses and workshops, lik
 ## What I learned
 The business surveys taught me the most. Companies told us they weren't sure what they had to report and that their energy data was spread across different places. Those answers became the problems RECtify tries to solve.
 
-While working on RECtify, I noticed that most carbon tools were built for companies, not for individuals. That became my independent research.
+While working on RECtify, I noticed that most carbon tools were built for companies, not for individuals. That idea became my independent research.
 
 RECtify helps businesses track their emissions today. My research explored how AI could take the next step and help individuals too, and that's what I want to study.
 
